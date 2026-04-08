@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ग्रामपंचायत</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://kit.fontawesome.com/6b0b5e2c1c.js" crossorigin="anonymous"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Header -->
+  <header class="header">
+    <h1>ग्रामपंचायत</h1>
+    <p>सुंदरखेड, बुलढाणा</p>
+
+    <div class="welcome">
+      <div class="avatar">
+        <i class="fas fa-user"></i>
+      </div>
+      <div>
+        <small>आपले स्वागत आहे</small>
+        <h3>विजय देविदास पाटील</h3>
+      </div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <main class="content">
+    <div class="grid">
+
+      <div class="card" onclick="handleClick('सूचना')">
+        <div class="icon orange"><i class="fas fa-bell"></i></div>
+        <p>सूचना</p>
+      </div>
+
+      <div class="card" onclick="handleClick('चौकशी')">
+        <div class="icon purple"><i class="fas fa-comment-dots"></i></div>
+        <p>चौकशी</p>
+      </div>
+
+      <div class="card" onclick="handleClick('मालमत्ता / कर')">
+        <div class="icon green"><i class="fas fa-rupee-sign"></i></div>
+        <p>मालमत्ता / कर</p>
+      </div>
+
+      <div class="card" onclick="handleClick('प्रोफाइल')">
+        <div class="icon blue"><i class="fas fa-user"></i></div>
+        <p>प्रोफाइल</p>
+      </div>
+
+    </div>
+  </main>
+  <!-- Suchna Screen -->
+<div id="suchnaScreen" class="suchna-screen" style="display:none;">
+
+  <div class="suchna-header">
+    <button onclick="goBack()">←</button>
+    <h2>सूचना</h2>
+  </div>
+ 
+  <div class="tabs">
+    <span class="active">सर्व</span>
+   <span> ग्रामसभा </span>
+    <span>आरोग्य </span>
+    <span>मालमत्ता कर </span>
+    <span>महत्वाच्या</span>
+  </div>
+
+  <div class="suchna-list">
+
+    <div class="suchna-card">
+      <div class="icon"><i class="fas fa-bell"></i></div>
+      <div class="text">
+        <h4>मालमत्ता कर भरण्याची अंतिम मुदत वाढली</h4>
+      <p>मालमत्ता कर भरण्याची अंतिम मुदत ३० डिसेंबर २०२५ पर्यंत वाढविण्यात आली आहे.दंड टाळण्यासाठी नागरिकांना नवीन अंतिम मुदतीपूर्वी त्यांचे थकबाकी भरण्याची विनंती करण्यात येत आहे .</p>
+        <small>20 ऑक्टोबर  २०२५</small>
+      </div>
+    </div>
+
+    <div class="suchna-card">
+      <div class="icon"><i class="fas fa-bell"></i></div>
+      <div class="text">
+        <h4>पाणीपुरवठा देखभाल </h4>
+        <p>देखभालीच्या कामामुळे १० नोव्हेंबर २०२५ रोजी सकाळी १० ते ४ वाजेपर्यंत पाणीपुरवठा खंडित राहील. कृपया दिवसभर पुरेसा पाणीसाठा करा.</p>
+        <small>31 ऑक्टोबर २०२५</small>
+      </div>
+    </div>
+
+     <div class="suchna-card">
+      <div class="icon"><i class="fas fa-bell"></i></div>
+      <div class="text">
+        <h4>स्वच्छता मोहीम - स्वच्छ भारत अभियान </h4>
+        <p>२ नोव्हेंबर २०२५ रोजी गावव्यापी स्वच्छता मोहीमेत सामील व्हा. आपण सर्वजण आपले गाव स्वच्छ आणि हिरवेगार ठेवण्यासाठी एकत्र येऊया.</p>
+        <small>25 ऑक्टोबर २०२५</small>
+      </div>
+    </div>
+
+    <div class="suchna-card">
+      <div class="icon"><i class="fas fa-bell"></i></div>
+      <div class="text">
+        <h4>स्वच्छता मोहीम - स्वच्छ भारत अभियान </h4>
+        <p>२ नोव्हेंबर २०२५ रोजी गावव्यापी स्वच्छता मोहीमेत सामील व्हा. आपण सर्वजण आपले गाव स्वच्छ आणि हिरवेगार ठेवण्यासाठी एकत्र येऊया.</p>
+        <small>25 ऑक्टोबर २०२५</small>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+  <!-- Footer -->
+<footer class="footer">
+  <p>संपर्क: श्री. शिवाजीराव जाधव</p>
+  <span>फोन: ९८७६५४३२१०</span>
+
+  <!-- Address -->
+  <div class="address">
+    <p>ग्रामपंचायत कार्यालय,</p>
+    <p>पंचायत समिती, बुलडाणा</p>
+    <p>फोन: ९८४४३३२२९०</p>
+  </div>
+
+  <!-- Social Icons -->
+  <div class="social">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-whatsapp"></i>
+    <i class="fab fa-youtube"></i>
+  </div>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
